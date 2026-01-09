@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>dark</theme>
+        <documentTitle>Selenium Automation Report</documentTitle>
+        <reportName>Regression Test Execution</reportName>
+        <timeStampFormat>dd-MM-yyyy HH:mm:ss</timeStampFormat>
+    </configuration>
+</extentreports>
