@@ -18,6 +18,15 @@ public class ConfigReader {
      static{
 
          try {
+             String env = System.getProperty("env");
+
+             if (env == null || env.isEmpty())
+             {
+                 env = "qa";
+             }
+
+             String filePath = "src/test/resources/config-"+env+".properties";
+
              FileInputStream fileInputStream = new FileInputStream("src/test/resources/config.properties");
              properties = new Properties();
              properties.load(fileInputStream);
