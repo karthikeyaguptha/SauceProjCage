@@ -27,7 +27,7 @@ public class ConfigReader {
 
              String filePath = "src/test/resources/config-"+env+".properties";
 
-             FileInputStream fileInputStream = new FileInputStream("src/test/resources/config.properties");
+             FileInputStream fileInputStream = new FileInputStream(filePath);
              properties = new Properties();
              properties.load(fileInputStream);
          }catch (IOException e)

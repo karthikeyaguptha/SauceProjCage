@@ -21,7 +21,7 @@ public class LoginStepDef {
 
     @When("User logs in with valid credentials")
     public void user_logs_in_with_valid_credentials() {
-        loginPage.login("standard_user", "secret_sauce");
+        loginPage.login("standard_user", "secret_sauce1");
     }
 
     @Then("User should land on home page")

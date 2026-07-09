@@ -6,6 +6,8 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.firefox.FirefoxOptions;
+import org.openqa.selenium.safari.SafariDriver;
+import org.openqa.selenium.safari.SafariOptions;
 
 public class DriverManager {
 
@@ -31,12 +33,20 @@ public class DriverManager {
                 break;
 
             case "chrome":
-            default:
                 WebDriverManager.chromedriver().setup();
                 ChromeOptions chromeOptions = new ChromeOptions();
                 chromeOptions.addArguments("--disable-notifications");
                 chromeOptions.addArguments("--start-maximized");
                 webDriver = new ChromeDriver(chromeOptions);
+                break;
+
+            case "safari":
+            default:
+                WebDriverManager.safaridriver().setup();
+                SafariOptions safariOptions = new SafariOptions();
+//                safariOptions.addArguments("--disable-notifications");
+//                safariOptions.addArguments("--start-maximized");
+                webDriver = new SafariDriver(safariOptions);
                 break;
         }
 
